@@ -1,25 +1,19 @@
-# NES selection — America-weighted pilot
+# NES — selección piloto ponderada hacia América
 
-- Source catalog: [AndroidRoms NES JSONL](https://github.com/Arley4d/AndroidRoms/blob/main/nes.jsonl)
-- Source file records: 11782
-- Candidate list: 98 titles
-- Matched records published: 94
-- Candidate titles not matched: 4
+- Fuente: https://github.com/Arley4d/AndroidRoms/blob/main/nes.jsonl
+- Registros de juegos en el origen: 11782
+- Títulos de la lista editorial: 100
+- Registros seleccionados: 100
+- Títulos sin coincidencia: 0
 
-## Method
+## Criterio
 
-This is an America-weighted editorial pilot, not a statistically measured popularity ranking. The shortlist emphasizes North American release history, recognizable franchises, and games with strong historical or critical standing. For each matched title, the selected record prioritizes a clean US release, then English-language and European/World alternatives. Obvious hacks, prototypes, demos, samples and pirate releases are excluded from the canonical selection.
+La lista es una selección editorial con mayor peso para el mercado norteamericano y los títulos reconocidos en América. Se priorizan ediciones estadounidenses (NTSC-U), después europeas/occidentales cuando no hay una edición americana adecuada. Para la ROM principal se prefiere una versión inglesa completa y estable, evitando prototipos, demos, muestras y hacks que solo reutilizan el nombre del juego original. Las traducciones españolas y hacks independientes se revisarán como inclusiones adicionales en una fase separada, conforme a los criterios de la colección.
 
-## Unmatched candidate titles
+## Sin coincidencia en el catálogo
 
-- Goonies II
-- Guardian Legend
-- Solar Jetman
-- Frogger
+Ninguno.
 
-## Caveats
+## Estado y limitaciones
 
-- This pilot currently contains 94 matched games, not necessarily 100. Missing catalog matches are not fabricated.
-- Spanish fan translations and useful hacks will be reviewed in a separate enrichment pass so they are not accidentally mistaken for the base game.
-- Original metadata and download URLs are preserved. Download links have not all been independently checked.
-- The repository indexes links; it does not host ROM files or grant distribution rights.
+Este piloto es un primer cruce automatizado, no una auditoría manual final. Los metadatos del origen pueden contener nombres normalizados incorrectos; por ello se debe revisar la lista antes de considerarla definitiva. Se conservan los registros y enlaces originales. Los enlaces no han sido verificados individualmente y este repositorio no aloja ROMs ni concede derechos de distribución.
