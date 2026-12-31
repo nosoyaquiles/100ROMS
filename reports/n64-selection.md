@@ -13,7 +13,7 @@ Fuente: [Arley4d/AndroidRoms](https://github.com/Arley4d/AndroidRoms), archivo `
 
 - Registros publicados: 100.
 - Rutas únicas: 100.
-- Selección editorial asistida por coincidencia de títulos y metadatos del catálogo; no es un ranking estadístico ni una auditoría manual exhaustiva de cada ROM.
+- Selección editorial asistida por coincidencia de títulos y metadatos del catálogo; se corrigieron las ediciones de Ocarina of Time y Majora's Mask para usar las ROMs nativas de N64 en región USA. No es un ranking estadístico ni una auditoría manual exhaustiva de cada ROM.
 - Los registros se deben revisar posteriormente para confirmar región, revisión y contenido real del archivo, especialmente cuando el catálogo fuente tenga nombres o metadatos inconsistentes.
 
 ## Rutas incluidas
