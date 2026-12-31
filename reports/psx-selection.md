@@ -117,3 +117,8 @@ Fuente: [Arley4d/AndroidRoms](https://github.com/Arley4d/AndroidRoms), `psx.json
 98. `Bomberman World (USA).chd`
 99. `Harvest Moon - Back to Nature (USA).chd`
 100. `SimCity 2000 (USA).chd`
+
+
+## Ajuste posterior: Tony Hawk's Pro Skater
+
+Se incorporaron cuatro entregas de la serie en sus versiones estadounidenses para PlayStation: Tony Hawk's Pro Skater, Tony Hawk's Pro Skater 2, Tony Hawk's Pro Skater 3 y Tony Hawk's Pro Skater 4. Para conservar el límite de 100 registros, sustituyeron cuatro títulos de menor prioridad dentro de esta selección: SimCity 2000, Croc 2, Bomberman World y Colin McRae Rally 2.0. Se mantienen las rutas únicas y la preferencia por ediciones USA en inglés.
