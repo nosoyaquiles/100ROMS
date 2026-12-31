@@ -1,26 +1,25 @@
-# NES curation report
+# NES selection — America-weighted pilot
 
-- Source: https://github.com/Arley4d/AndroidRoms/blob/main/nes.jsonl
-- Source records: 11782 file entries
-- Curated records matched: 168
-- Candidate titles considered: 178
-- Unmatched candidate titles: 4
+- Source catalog: [AndroidRoms NES JSONL](https://github.com/Arley4d/AndroidRoms/blob/main/nes.jsonl)
+- Source file records: 11782
+- Candidate list: 98 titles
+- Matched records published: 94
+- Candidate titles not matched: 4
 
-## Editorial weighting
+## Method
 
-America-first selection: North American releases and recognition receive priority; English-language USA/NTSC-U entries are preferred when equivalent. Spanish-language records are retained when the catalogue contains a distinct useful translation. Rankings are a curated editorial shortlist, not a measured sales database.
+This is an America-weighted editorial pilot, not a statistically measured popularity ranking. The shortlist emphasizes North American release history, recognizable franchises, and games with strong historical or critical standing. For each matched title, the selected record prioritizes a clean US release, then English-language and European/World alternatives. Obvious hacks, prototypes, demos, samples and pirate releases are excluded from the canonical selection.
 
-## Matching notes
+## Unmatched candidate titles
 
-Records were matched against catalog title metadata. Selection favors US region, English/Spanish language, non-hack canonical entries and rating as a tie-breaker. Multiple revisions/regions of the same base game are not intentionally duplicated.
+- Goonies II
+- Guardian Legend
+- Solar Jetman
+- Frogger
 
-## Unmatched titles
+## Caveats
 
-- RC Pro-Am II
-- Kick Master
-- BaseWars
-- WWF WrestleFest
-
-## Important
-
-The JSONL records preserve original download URLs and metadata. Links are not individually verified for availability yet. This repository indexes links; it does not host game files or grant distribution rights.
+- This pilot currently contains 94 matched games, not necessarily 100. Missing catalog matches are not fabricated.
+- Spanish fan translations and useful hacks will be reviewed in a separate enrichment pass so they are not accidentally mistaken for the base game.
+- Original metadata and download URLs are preserved. Download links have not all been independently checked.
+- The repository indexes links; it does not host ROM files or grant distribution rights.
